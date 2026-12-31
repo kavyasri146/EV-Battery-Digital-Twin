@@ -1,0 +1,15 @@
+numpy==2.4.6
+pandas
+scikit-learn==1.6.1
+scipy==1.16.3
+joblib==1.6.0
+tensorflow==2.22.0
+streamlit
+plotly
+matplotlib
+seaborn
+shap
+lime
+openpyxl
+google-api-python-client
+google-auth
